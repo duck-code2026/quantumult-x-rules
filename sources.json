@@ -1,4 +1,10 @@
 {
+  "AWA": {
+    "count": 670,
+    "observed_since": "2026-12-25",
+    "sha256": "d91746abcb9da51c5c1ec401a61eb560e1ae6c5959c56b771b0e34f555507991",
+    "url": "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/Filters/AWAvenue-Ads-Rule-QuantumultX-Only.Ads.list"
+  },
   "China": {
     "count": 3753,
     "observed_since": "2026-12-25",
@@ -52,6 +58,12 @@
     "observed_since": "2026-12-25",
     "sha256": "da8c2de57faace1550135e5859a80ef4bd5003f22fbbb319278237cd8e328751",
     "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/WeChat/WeChat.list"
+  },
+  "anti": {
+    "count": 104581,
+    "observed_since": "2026-12-25",
+    "sha256": "b9ccdfbd3009e72f625f9d6c02a55a650673072817dc40d3cb46fecfefb75b9f",
+    "url": "https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-surge.txt"
   },
   "binanceguide": {
     "count": 7,

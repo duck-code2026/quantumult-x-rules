@@ -10,13 +10,17 @@ HOST,api.together.xyz,proxy
 HOST,api.waqi.info,proxy
 HOST,apm-misaka.biliapi.net,proxy
 HOST,apple.com.akadns.net,proxy
+HOST,appleworldwidedeveloper.hb-api.omtrdc.net,proxy
+HOST,appleworldwidedeveloper.sc.omtrdc.net,proxy
 HOST,aqi.aqicn.org,proxy
+HOST,asahishimbun.sc.omtrdc.net,proxy
 HOST,assets1.xboxlive.com,proxy
 HOST,assets2.xboxlive.com,proxy
 HOST,az416426.vo.msecnd.net,proxy
 HOST,az668014.vo.msecnd.net,proxy
 HOST,az764295.vo.msecnd.net,proxy
 HOST,bbs.boingboing.net,proxy
+HOST,beatselectronicsllc.tt.omtrdc.net,proxy
 HOST,beck-online.beck.de,proxy
 HOST,blizzard.nefficient.co.kr,proxy
 HOST,cdn-spotify-experiments.conductrics.com,proxy
@@ -36,6 +40,7 @@ HOST,dc.services.visualstudio.com,proxy
 HOST,dca-lm-livedazn.secure.footprint.net,proxy
 HOST,deutschewelle.h-cdn.com,proxy
 HOST,dl.begellhouse.com,proxy
+HOST,ea.tt.omtrdc.net,proxy
 HOST,edge.cwtv-vod-ext.top.comcast.net,proxy
 HOST,elib.maruzen.co.jp,proxy
 HOST,faronics.kayako.com,proxy
@@ -51,10 +56,12 @@ HOST,hub.slarker.me,proxy
 HOST,hulu.com.c.footprint.net,proxy
 HOST,i.jeded.com,proxy
 HOST,imperial.insendi.com,proxy
+HOST,linkedin.sc.omtrdc.net,proxy
 HOST,live-patreon-marketing.pantheonsite.io,proxy
 HOST,login.microsoftonline.com,proxy
 HOST,medone-education.thieme.com,proxy
 HOST,muse.jhu.edu,proxy
+HOST,nationalaustraliaban.tt.omtrdc.net,proxy
 HOST,nbbb1bb7.pmhcjk.com,proxy
 HOST,ntp-c.colorado.edu,proxy
 HOST,ntp.time.nl,proxy
@@ -70,6 +77,7 @@ HOST,ntp6.ntp-servers.net,proxy
 HOST,ntp7.ntp-servers.net,proxy
 HOST,ntppool1.time.nl,proxy
 HOST,ntppool2.time.nl,proxy
+HOST,nvidia.tt.omtrdc.net,proxy
 HOST,ood.opsource.net,proxy
 HOST,practivate.adobe,proxy
 HOST,practivate.adobe.ipp,proxy
@@ -78,6 +86,7 @@ HOST,practivate.adobe.ntp,proxy
 HOST,public-us-pingsx.api.clonoth.com,proxy
 HOST,push-apple.com.akadns.net,proxy
 HOST,q676790b.pmhcjk.com,proxy
+HOST,qualcomm.sc.omtrdc.net,proxy
 HOST,rpg.pic-imges.com,proxy
 HOST,rss.4040940.xyz,proxy
 HOST,rss.datuan.dev,proxy
@@ -96,6 +105,8 @@ HOST,rsshub.umzzz.com,proxy
 HOST,rsshub.woodland.cafe,proxy
 HOST,rsshub2.asailor.org,proxy
 HOST,rt.services.visualstudio.com,proxy
+HOST,standchartbank.sc.omtrdc.net,proxy
+HOST,standchartbank.tt.omtrdc.net,proxy
 HOST,tesla-cdn.thron.com,proxy
 HOST,time.windows.com,proxy
 HOST,translomatic.foxfortmobile.com,proxy
@@ -104,6 +115,7 @@ HOST,ut1-time.colorado.edu,proxy
 HOST,utcnist.colorado.edu,proxy
 HOST,utcnist2.colorado.edu,proxy
 HOST,utcnist3.colorado.edu,proxy
+HOST,vmware.tt.omtrdc.net,proxy
 HOST,vscode.search.windows.net,proxy
 HOST,vsmarketplacebadge.apphb.com,proxy
 HOST,wetv.qq.com,proxy
@@ -959,6 +971,7 @@ HOST-SUFFIX,ad69.com,proxy
 HOST-SUFFIX,adam.jp,proxy
 HOST-SUFFIX,adanaatikhaber.com,proxy
 HOST-SUFFIX,adaptivecards.io,proxy
+HOST-SUFFIX,adbecrsl.com,proxy
 HOST-SUFFIX,adbkm.com,proxy
 HOST-SUFFIX,adblockcdn.com,proxy
 HOST-SUFFIX,adblockplus.org,proxy
@@ -6211,6 +6224,7 @@ HOST-SUFFIX,contechacademy.com,proxy
 HOST-SUFFIX,content.office.net,proxy
 HOST-SUFFIX,contentful.com,proxy
 HOST-SUFFIX,convio.net,proxy
+HOST-SUFFIX,conviva.com,proxy
 HOST-SUFFIX,convrgencegame.com,proxy
 HOST-SUFFIX,coobay.com,proxy
 HOST-SUFFIX,cooer.su,proxy
@@ -7321,6 +7335,7 @@ HOST-SUFFIX,disneynow.com,proxy
 HOST-SUFFIX,disneypeoplesurveys.com,proxy
 HOST-SUFFIX,disneyplus.bn5x.net,proxy
 HOST-SUFFIX,disneyplus.com,proxy
+HOST-SUFFIX,disneyplus.com.ssl.sc.omtrdc.net,proxy
 HOST-SUFFIX,disneyprivacycenter.com,proxy
 HOST-SUFFIX,disneyredirects.com,proxy
 HOST-SUFFIX,disneysrivieraresort.com,proxy
@@ -8628,8 +8643,10 @@ HOST-SUFFIX,espadoldettol.com.ar,proxy
 HOST-SUFFIX,esperanzagomez.org,proxy
 HOST-SUFFIX,espn.co.uk,proxy
 HOST-SUFFIX,espn.com,proxy
+HOST-SUFFIX,espn.hb.omtrdc.net,proxy
 HOST-SUFFIX,espn.net,proxy
 HOST-SUFFIX,espncdn.com,proxy
+HOST-SUFFIX,espndotcom.tt.omtrdc.net,proxy
 HOST-SUFFIX,espnqa.com,proxy
 HOST-SUFFIX,esports.gg,proxy
 HOST-SUFFIX,esposasymaridos.com,proxy
@@ -12427,7 +12444,9 @@ HOST-SUFFIX,hulkshare.com,proxy
 HOST-SUFFIX,huloo.cc,proxy
 HOST-SUFFIX,huloo.tv,proxy
 HOST-SUFFIX,hulu.com,proxy
+HOST-SUFFIX,hulu.hb.omtrdc.net,proxy
 HOST-SUFFIX,hulu.jp,proxy
+HOST-SUFFIX,hulu.sc.omtrdc.net,proxy
 HOST-SUFFIX,hulu.tv,proxy
 HOST-SUFFIX,hulu.us,proxy
 HOST-SUFFIX,huluaction.com,proxy
@@ -17145,6 +17164,7 @@ HOST-SUFFIX,mwhentai.net,proxy
 HOST-SUFFIX,mx.hao123.com,proxy
 HOST-SUFFIX,mx981.com,proxy
 HOST-SUFFIX,mxlogin.com,proxy
+HOST-SUFFIX,mxmcdn.net,proxy
 HOST-SUFFIX,mxroute.com,proxy
 HOST-SUFFIX,mxroutedocs.com,proxy
 HOST-SUFFIX,mxroutehelp.com,proxy
@@ -17380,6 +17400,8 @@ HOST-SUFFIX,mytrannycams.com,proxy
 HOST-SUFFIX,mytrk.link,proxy
 HOST-SUFFIX,mytving.com,proxy
 HOST-SUFFIX,mytvsuper.com,proxy
+HOST-SUFFIX,mytvsuperlimited.hb.omtrdc.net,proxy
+HOST-SUFFIX,mytvsuperlimited.sc.omtrdc.net,proxy
 HOST-SUFFIX,myvisaluxuryhotels.com,proxy
 HOST-SUFFIX,myvodafone.com.au,proxy
 HOST-SUFFIX,myvodafone.com.ws,proxy
@@ -17412,6 +17434,7 @@ HOST-SUFFIX,naaktevrouwenporno.com,proxy
 HOST-SUFFIX,nab.com.au,proxy
 HOST-SUFFIX,nabble.com,proxy
 HOST-SUFFIX,nabtravellercard.com.au,proxy
+HOST-SUFFIX,naiadsystems.com,proxy
 HOST-SUFFIX,naihenda.shop,proxy
 HOST-SUFFIX,naihendauou.lol,proxy
 HOST-SUFFIX,naijauncut.com,proxy
@@ -17515,6 +17538,7 @@ HOST-SUFFIX,nbcolympics.com,proxy
 HOST-SUFFIX,nbcsports.com,proxy
 HOST-SUFFIX,nbcsports.h-cdn.com,proxy
 HOST-SUFFIX,nbcudigitaladops.com,proxy
+HOST-SUFFIX,nbcuni.com,proxy
 HOST-SUFFIX,nbcuniversal.com,proxy
 HOST-SUFFIX,nbdh15.buzz,proxy
 HOST-SUFFIX,nbtvpn.com,proxy

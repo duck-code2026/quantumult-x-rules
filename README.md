@@ -5,8 +5,8 @@
 | 名称 | 建议策略 | 主要内容 |
 | --- | --- | --- |
 | Allow | direct | 误拦截修正 |
-| WeChat | direct | 微信、微信支付 |
 | Ads | reject | 广告与跟踪，排除安全浏览检查 |
+| WeChat | direct | 微信、微信支付 |
 | Crypto | 自选 | 交易所、行情、钱包、链上工具 |
 | AI | 自选 | OpenAI、Claude |
 | Telegram | 自选 | 域名和 IPv4、IPv6 网段 |
@@ -16,6 +16,10 @@
 | Global | 自选 | 流媒体及全球服务 |
 | Extra | 与 Global 相同 | 额外的国际站点 |
 | China | direct | 国内域名、IPv4 和 IPv6 网段 |
+
+## 广告来源
+
+采用 [AWAvenue 纯广告版](https://github.com/TG-Twilight/AWAvenue-Ads-Rule) 和 MetaCubeX 广告域名。旧广告清单的条目须经这两份来源或 [anti-AD](https://github.com/privacy-protection-tools/anti-AD) 再次确认。仅将 anti-AD 用于交叉检查，避免对整组微信服务或通用图片 CDN 做宽泛拦截。跟踪域名单独处理。来源许可包含 [GPL-3.0](licenses/GPL-3.0.txt) 和 [anti-AD MIT](licenses/anti-AD-MIT.txt)。
 
 ## 更新和排查
 

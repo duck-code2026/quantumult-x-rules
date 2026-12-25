@@ -21,6 +21,8 @@ SOURCES = {f"geo-{name}": GEO + f"geosite/classical/{name}.list" for name in
 SOURCES.update({name: BM + f"{name}/{name}.list" for name in
                 "WeChat Netflix Global GlobalMedia China ChinaIPs".split()})
 SOURCES.update({
+    "AWA": RAW+"TG-Twilight/AWAvenue-Ads-Rule/main/Filters/AWAvenue-Ads-Rule-QuantumultX-Only.Ads.list",
+    "anti": RAW+"privacy-protection-tools/anti-AD/master/anti-ad-surge.txt",
     "Unbreak": OLD+"Unbreak.list", "wAdv": OLD+"Advertising.list",
     "NobyDa": RAW+"NobyDa/Script/master/QuantumultX/AdRule.list",
     "Tracking": OLD+"Tracking.list",
@@ -33,8 +35,8 @@ SOURCES.update({
 # Order matters. Set force-policy on every subscription.
 GROUPS = {
     "Allow": ("Unbreak",),
+    "Ads": ("AWA","NobyDa","wAdv","Tracking","geo-category-ads-all"),
     "WeChat": ("WeChat",),
-    "Ads": ("NobyDa","wAdv","Tracking","geo-category-ads-all"),
     "Crypto": ("geo-category-cryptocurrency","geo-bybit","geo-binance","geo-okx","byguide","byws","binanceguide"),
     "AI": ("geo-openai","geo-anthropic"),
     "Telegram": ("geo-telegram","telegram-ip","tgip"),
@@ -45,7 +47,7 @@ GROUPS = {
     "Extra": ("geo-gfw",),
     "China": ("China","ChinaIPs"),
 }
-MINIMUM = dict(zip(GROUPS, (20,20,6000,220,30,22,35,500,500,24000,0,14500)))
+MINIMUM = dict(zip(GROUPS, (20,4000,20,220,30,22,35,500,500,24000,0,14500)))
 TYPES = "HOST HOST-SUFFIX HOST-WILDCARD HOST-KEYWORD USER-AGENT IP-CIDR IP6-CIDR IP-ASN".split()
 NO_BLOCK = {"token.safebrowsing.apple","safebrowsing.googleapis.com",
             "safebrowsing.googleapis-cn.com","safebrowsing.urlsec.qq.com"}
@@ -146,13 +148,19 @@ def build():
                 print("::warning::No rule changes observed for 90+ days: "+key)
             status[key] = dict(url=SOURCES[key],count=len(rules),sha256=sha,observed_since=changed)
             inputs[key] = rules
+    # Legacy lists contribute only independently corroborated rules.
+    recent = set(inputs["anti"] + inputs["AWA"] + inputs["geo-category-ads-all"])
+    for key in ("NobyDa","wAdv"):
+        inputs[key] = [rule for rule in inputs[key] if redundant(rule,recent)]
     extra = supplemental()
     seen,generated = set(),{}
     for group,keys in GROUPS.items():
         candidates = extra[group]+[r for key in keys for r in inputs[key]]
         filtered = set()
         for r in candidates:
-            if group=="Ads" and r[1] in NO_BLOCK:
+            if group=="Ads" and (r[1] in NO_BLOCK or r[1] in {
+                "wxs.qq.com","wximg.wxs.qq.com","wxa.wxs.qq.com","wxsmw.wxs.qq.com",
+                "p3-tt.byteimg.com","weixin.qq.com","qq.com","tenpay.com"}):
                 continue
             if not redundant(r,seen):
                 filtered.add(r)
@@ -210,7 +218,7 @@ def test(groups):
         group,*domains = line.split()
         for domain in domains:
             check(first(domain)==group,f"{domain} resolves to {first(domain)} instead of {group}")
-    for host in NO_BLOCK|{"acs.m.goofish.com","g-acs.m.goofish.com","api.amemv.com","aweme.snssdk.com","interface.music.163.com","api3-normal-c.amemv.com","api3-core-c.amemv.com"}:
+    for host in NO_BLOCK|{"p3-tt.byteimg.com","mp.weixin.qq.com","wx.tenpay.com","login.weixin.qq.com","res.wx.qq.com","weixin.qq.com","wxa.wxs.qq.com","acs.m.goofish.com","g-acs.m.goofish.com","api.amemv.com","aweme.snssdk.com","interface.music.163.com","api3-normal-c.amemv.com","api3-core-c.amemv.com"}:
         check(first(host)!="Ads",host)
     check(first("notbybit.example")!="Crypto","keyword leak")
     check(first("steam-example.invalid")!="Steam","keyword leak")

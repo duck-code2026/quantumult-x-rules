@@ -8,3 +8,6 @@ Netflix netflix.com nflxvideo.net
 Steam store.steampowered.com steamcommunity.com
 China www.baidu.com www.taobao.com
 Ads pangolin.snssdk.com
+Ads wxsnsdy.wxs.qq.com wxsnsdythumb.wxs.qq.com ad.zijieapi.com
+WeChat mp.weixin.qq.com wx.tenpay.com login.weixin.qq.com
+China acs.m.goofish.com g-acs.m.goofish.com api.amemv.com
