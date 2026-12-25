@@ -26,4 +26,5 @@ jobs:
           if ! git diff --cached --quiet; then
             git commit -m 'Refresh validated rule lists'
             git push origin HEAD:main
+            python3 refresh.py
           fi
