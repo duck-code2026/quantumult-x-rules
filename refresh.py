@@ -17,7 +17,7 @@ targets = []
 for name in names:
     if re.fullmatch(r"(?:rules/[a-zA-Z]+\.list|rewrite/[a-zA-Z]+\.snippet)",name) and Path(name).is_file():
         targets.append("@main/"+name)
-        if name=="rules/Global.list":
+        if name in ("rules/Global.list","rules/China.list"):
             targets.append("/"+name)
 
 def refresh(path):
