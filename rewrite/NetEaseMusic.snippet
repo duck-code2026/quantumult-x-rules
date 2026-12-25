@@ -1,0 +1,4 @@
+#!name=网易云音乐广告
+hostname = interface.music.163.com, interface?.music.163.com, ipv4.music.163.com
+^https?:\/\/(?:ipv4|interface[0-9]?)\.music\.163\.com\/(?:api|eapi|weapi)\/ad(?:\/|\?|$) url reject-dict
+^https?:\/\/interface[0-9]?\.music\.163\.com\/(?:api|eapi|weapi)\/v[0-9]+\/content\/exposure\/comment\/banner(?:\/|\?|$) url reject-dict

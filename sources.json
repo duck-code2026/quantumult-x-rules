@@ -89,6 +89,24 @@
     "sha256": "96dd81ea55482e03ccfb02548acbc31557e151cc98bd0cdeb33e100c4ed3e019",
     "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/classical/anthropic.list"
   },
+  "geo-apple-cn": {
+    "count": 165,
+    "observed_since": "2026-12-25",
+    "sha256": "d66252f6d281fe443633a2282a62b445dbc06818d1c67a7bc566f6f1f419502b",
+    "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/classical/apple-cn.list"
+  },
+  "geo-apple-intelligence": {
+    "count": 5,
+    "observed_since": "2026-12-25",
+    "sha256": "93cc33f522922109a2c2971987dc83d04bcbbf0d557e6c45ea328f6c40b06bd3",
+    "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/classical/apple-intelligence.list"
+  },
+  "geo-apple-tvplus": {
+    "count": 8,
+    "observed_since": "2026-12-25",
+    "sha256": "0bee9d037808ca4b9b662dff5cb249b173c6371f3437de7ef5596d426fe49e89",
+    "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/classical/apple-tvplus.list"
+  },
   "geo-binance": {
     "count": 46,
     "observed_since": "2026-12-25",

@@ -1,0 +1,4 @@
+#!name=闲鱼开屏与信息流广告
+hostname = acs.m.goofish.com, g-acs.m.goofish.com
+^https?:\/\/(?:g-)?acs\.m\.goofish\.com\/gw\/mtop\.taobao\.idlecommerce\.splash\.ads\/ url reject-dict
+^https?:\/\/(?:g-)?acs\.m\.goofish\.com\/gw\/mtop\.taobao\.(?:idlehome\.home\.nextfresh|idlemtopsearch\.search|idle\.local\.home|idle\.item\.recommend\.list)\/ url script-response-body https://cdn.jsdelivr.net/gh/duck-code2026/quantumult-x-rules@b1fa599f5c79226e4e211e5f4f8c5094cac4c0e8/rewrite/clean.js

@@ -9,7 +9,6 @@ HOST,api.okzy.tv,proxy
 HOST,api.together.xyz,proxy
 HOST,api.waqi.info,proxy
 HOST,apm-misaka.biliapi.net,proxy
-HOST,apple.com.akadns.net,proxy
 HOST,appleworldwidedeveloper.hb-api.omtrdc.net,proxy
 HOST,appleworldwidedeveloper.sc.omtrdc.net,proxy
 HOST,aqi.aqicn.org,proxy
@@ -122,7 +121,6 @@ HOST,wetv.qq.com,proxy
 HOST,widgets.stripst.com,proxy
 HOST,wrds-www.wharton.upenn.edu,proxy
 HOST,ws.audioscrobbler.com,proxy
-HOST,www-cdn.icloud.com.akadns.net,proxy
 HOST,yangzhi.app,proxy
 HOST,ztedevices.com,proxy
 HOST-SUFFIX,000webhost.com,proxy
@@ -2171,12 +2169,9 @@ HOST-SUFFIX,appl-e.com,proxy
 HOST-SUFFIX,appl.com,proxy
 HOST-SUFFIX,appl4e.com,proxy
 HOST-SUFFIX,appla.com,proxy
-HOST-SUFFIX,apple-cloudkit.com,proxy
 HOST-SUFFIX,apple-darwin.com,proxy
 HOST-SUFFIX,apple-darwin.net,proxy
 HOST-SUFFIX,apple-darwin.org,proxy
-HOST-SUFFIX,apple-dns.com,proxy
-HOST-SUFFIX,apple-dns.net,proxy
 HOST-SUFFIX,apple-enews.com,proxy
 HOST-SUFFIX,apple-expo.com,proxy
 HOST-SUFFIX,apple-expo.eu,proxy
@@ -2184,9 +2179,7 @@ HOST-SUFFIX,apple-hk.com,proxy
 HOST-SUFFIX,apple-imac.com,proxy
 HOST-SUFFIX,apple-inc.net,proxy
 HOST-SUFFIX,apple-livephotoskit.com,proxy
-HOST-SUFFIX,apple-mapkit.com,proxy
 HOST-SUFFIX,apple-online.com,proxy
-HOST-SUFFIX,apple-pay.com,proxy
 HOST-SUFFIX,apple-pay.rs,proxy
 HOST-SUFFIX,apple-pay.wang,proxy
 HOST-SUFFIX,apple-store.net,proxy
@@ -2202,7 +2195,6 @@ HOST-SUFFIX,apple.ca,proxy
 HOST-SUFFIX,apple.ch,proxy
 HOST-SUFFIX,apple.cl,proxy
 HOST-SUFFIX,apple.cm,proxy
-HOST-SUFFIX,apple.co,proxy
 HOST-SUFFIX,apple.co.cr,proxy
 HOST-SUFFIX,apple.co.hu,proxy
 HOST-SUFFIX,apple.co.jp,proxy
@@ -2211,7 +2203,6 @@ HOST-SUFFIX,apple.co.mz,proxy
 HOST-SUFFIX,apple.co.nz,proxy
 HOST-SUFFIX,apple.co.th,proxy
 HOST-SUFFIX,apple.co.uk,proxy
-HOST-SUFFIX,apple.com,proxy
 HOST-SUFFIX,apple.com.af,proxy
 HOST-SUFFIX,apple.com.au,proxy
 HOST-SUFFIX,apple.com.bo,proxy
@@ -2362,7 +2353,6 @@ HOST-SUFFIX,applemalaysia.com.my,proxy
 HOST-SUFFIX,applemasters.info,proxy
 HOST-SUFFIX,applemusic.berlin,proxy
 HOST-SUFFIX,applemusic.co,proxy
-HOST-SUFFIX,applemusic.com,proxy
 HOST-SUFFIX,applemusic.com.au,proxy
 HOST-SUFFIX,applemusic.hamburg,proxy
 HOST-SUFFIX,applemusic.wang,proxy
@@ -12617,11 +12607,9 @@ HOST-SUFFIX,ichigocandy.com,proxy
 HOST-SUFFIX,ichineseporn.com,proxy
 HOST-SUFFIX,icij.org,proxy
 HOST-SUFFIX,icl-fi.org,proxy
-HOST-SUFFIX,icloud-content.com,proxy
 HOST-SUFFIX,icloud-isupport.com,proxy
 HOST-SUFFIX,icloud-sandbox.com,proxy
 HOST-SUFFIX,icloud.ch,proxy
-HOST-SUFFIX,icloud.com,proxy
 HOST-SUFFIX,icloud.de,proxy
 HOST-SUFFIX,icloud.ee,proxy
 HOST-SUFFIX,icloud.fi,proxy
@@ -13760,7 +13748,6 @@ HOST-SUFFIX,itunes-radio.net,proxy
 HOST-SUFFIX,itunes.ca,proxy
 HOST-SUFFIX,itunes.co,proxy
 HOST-SUFFIX,itunes.co.th,proxy
-HOST-SUFFIX,itunes.com,proxy
 HOST-SUFFIX,itunes.hk,proxy
 HOST-SUFFIX,itunes.mx,proxy
 HOST-SUFFIX,itunes.org,proxy
@@ -15408,7 +15395,6 @@ HOST-SUFFIX,ma.hao123.com,proxy
 HOST-SUFFIX,ma1lib.org,proxy
 HOST-SUFFIX,mabbank.com,proxy
 HOST-SUFFIX,mac-mini.com,proxy
-HOST-SUFFIX,mac.com,proxy
 HOST-SUFFIX,mac.com.au,proxy
 HOST-SUFFIX,mac.eu,proxy
 HOST-SUFFIX,mac.rs,proxy

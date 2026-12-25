@@ -1,5 +1,14 @@
 name: Refresh rules
 on:
+  push:
+    branches: [main]
+    paths:
+      - 'rewrite/**'
+      - 'rules/**'
+      - '*.py'
+      - '*.txt'
+      - 'test*.js'
+      - '.github/workflows/update.yml'
   workflow_dispatch:
   schedule:
     - cron: '23 21 * * *'
@@ -14,17 +23,24 @@ jobs:
     timeout-minutes: 12
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - name: Build and check
         run: |
           python3 build.py
           node test.js
+          node test-x.js
+          python3 check_rewrites.py
       - name: Publish changed lists
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add -- rules/*.list sources.json
+          git add -- rules/*.list sources.json rewrite/*.snippet
           if ! git diff --cached --quiet; then
             git commit -m 'Refresh validated rule lists'
             git push origin HEAD:main
-            python3 refresh.py
           fi
+      - name: Refresh CDN
+        env:
+          PREVIOUS: ${{ github.event.before || github.sha }}
+        run: python3 refresh.py

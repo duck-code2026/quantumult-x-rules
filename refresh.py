@@ -1,4 +1,5 @@
-"""Refresh jsDelivr only for the changed public list paths."""
+"""Refresh jsDelivr for changed lists and remote snippets."""
+import os
 from concurrent.futures import ThreadPoolExecutor
 from urllib.request import urlopen
 from pathlib import Path
@@ -6,12 +7,15 @@ import json
 import re
 import subprocess
 
+base = os.environ.get("PREVIOUS", "HEAD^")
+if base == "0"*40:
+    base = "HEAD^"
 names = subprocess.check_output(
-    ["git","diff","--name-only","HEAD^","HEAD","--","rules"],text=True
+    ["git","diff","--name-only",base,"HEAD","--","rules","rewrite"],text=True
 ).splitlines()
 targets = []
 for name in names:
-    if re.fullmatch(r"rules/[a-zA-Z]+\.list",name) and Path(name).is_file():
+    if re.fullmatch(r"(?:rules/[a-zA-Z]+\.list|rewrite/[a-zA-Z]+\.snippet)",name) and Path(name).is_file():
         targets.append("@main/"+name)
         if name=="rules/Global.list":
             targets.append("/"+name)

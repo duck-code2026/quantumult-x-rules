@@ -11,3 +11,12 @@ Ads pangolin.snssdk.com
 Ads wxsnsdy.wxs.qq.com wxsnsdythumb.wxs.qq.com ad.zijieapi.com
 WeChat mp.weixin.qq.com wx.tenpay.com login.weixin.qq.com
 China acs.m.goofish.com g-acs.m.goofish.com api.amemv.com
+Apple apple.com www.apple.com.cn account.apple.com idmsa.apple.com appleid.apple.com apps.apple.com buy.itunes.apple.com
+Apple setup.icloud.com p01-contacts.icloud.com icloud.com.cn gateway.icloud.com p01-content.icloud-content.com push.apple.com courier.push.apple.com
+Apple music.apple.com amp-api.music.apple.com is1-ssl.mzstatic.com swcdn.apple.com mesu.apple.com gdmf.apple.com appldnld.apple.com
+Apple gspe1-ssl.ls.apple.com guzzoni.apple.com api.smoot.apple.com token.safebrowsing.apple ocsp.apple.com
+AppleAI apple-relay.apple.com apple-relay.cloudflare.com apple-relay.fastly-edge.com cp4.cloudflare.com
+AppleMedia tv.apple.com uts-api.itunes.apple.com play-edge.itunes.apple.com tv.applemusic.com
+ApplePrivacy metrics.icloud.com securemetrics.apple.com metrics.mzstatic.com iphonesubmissions.apple.com
+Ads iadsdk.apple.com api-adservices.apple.com
+ApplePrivacy supportmetrics.apple.com notes-analytics-events.apple.com metrics.apple.com weather-analytics-events.apple.com books-analytics-events.apple.com

@@ -1,0 +1,4 @@
+#!name=抖音开屏与信息流广告
+hostname = api3-core-c.amemv.com, api3-normal-c.amemv.com, api.amemv.com, aweme.snssdk.com
+^https?:\/\/(?:api3-(?:core|normal)-c\.amemv\.com|api\.amemv\.com|aweme\.snssdk\.com)\/api\/ad\/(?:v1\/splash\/stock|v16\/splash\/preload|splash\/stock\/realtime\/v1[45]|splash\/aweme\/v15)\/?(?:\?|$) url reject-dict
+^https?:\/\/(?:api3-(?:core|normal)-c\.amemv\.com|api\.amemv\.com|aweme\.snssdk\.com)\/aweme\/v[12]\/feed\/?(?:\?|$) url script-response-body https://cdn.jsdelivr.net/gh/duck-code2026/quantumult-x-rules@b1fa599f5c79226e4e211e5f4f8c5094cac4c0e8/rewrite/clean.js
