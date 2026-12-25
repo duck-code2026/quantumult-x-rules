@@ -1,0 +1,158 @@
+{
+  "China": {
+    "count": 3753,
+    "observed_since": "2026-12-25",
+    "sha256": "64e7c2de2b17a8b262f1c11cc26ea2f97d667943eae3254ed1edc3f0ca853322",
+    "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/China/China.list"
+  },
+  "ChinaIPs": {
+    "count": 19619,
+    "observed_since": "2026-12-25",
+    "sha256": "a6bd2ac2e518844a0d8d92022f1fb3c25ae1968fe6695b22425d5bfbd1afc7c5",
+    "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/ChinaIPs/ChinaIPs.list"
+  },
+  "Global": {
+    "count": 36014,
+    "observed_since": "2026-12-25",
+    "sha256": "e317ebbc267d2192e7c687167f64e77e9be6af8185f55d8135132de746875267",
+    "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Global/Global.list"
+  },
+  "GlobalMedia": {
+    "count": 2341,
+    "observed_since": "2026-12-25",
+    "sha256": "2ba855a164fab1edd51dbeaf3d6f326e766c8a15306a5d9b7bbaf015ab52f508",
+    "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/GlobalMedia/GlobalMedia.list"
+  },
+  "Netflix": {
+    "count": 1158,
+    "observed_since": "2026-12-25",
+    "sha256": "db77a6e4bc829fc9d7ce9d95ad96b7b7c6839ec5685a7c7481457ee6b3bb14f3",
+    "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Netflix/Netflix.list"
+  },
+  "NobyDa": {
+    "count": 7957,
+    "observed_since": "2026-12-25",
+    "sha256": "ea0742af1fef6b6e34eb203306c98dcbe7f12f7b5f943303972abb43c5f6042e",
+    "url": "https://raw.githubusercontent.com/NobyDa/Script/master/QuantumultX/AdRule.list"
+  },
+  "Tracking": {
+    "count": 90,
+    "observed_since": "2026-12-25",
+    "sha256": "707476a57a727983319037acf738f24af2ed48f35c4ee9f7362275fecff09856",
+    "url": "https://raw.githubusercontent.com/w37fhy/QuantumultX/master/Rules/Tracking.list"
+  },
+  "Unbreak": {
+    "count": 30,
+    "observed_since": "2026-12-25",
+    "sha256": "236fed7ec8aec6f38ef97afc2430988a5ebe02264242287d501aa84cd5b36dd5",
+    "url": "https://raw.githubusercontent.com/w37fhy/QuantumultX/master/Rules/Unbreak.list"
+  },
+  "WeChat": {
+    "count": 43,
+    "observed_since": "2026-12-25",
+    "sha256": "da8c2de57faace1550135e5859a80ef4bd5003f22fbbb319278237cd8e328751",
+    "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/WeChat/WeChat.list"
+  },
+  "binanceguide": {
+    "count": 7,
+    "observed_since": "2026-12-25",
+    "sha256": "8d0f184f71a380c7161018849bf24f401fa23d5e98bf57be3302f8744773108a",
+    "url": "https://raw.githubusercontent.com/binance/binance-spot-api-docs/master/rest-api.md"
+  },
+  "byguide": {
+    "count": 13,
+    "observed_since": "2026-12-25",
+    "sha256": "c8887b6a21f7bb75cd8f436541246eeb0c56343a08aa5763dbdb320e7814181a",
+    "url": "https://bybit-exchange.github.io/docs/v5/guide"
+  },
+  "byws": {
+    "count": 8,
+    "observed_since": "2026-12-25",
+    "sha256": "3bf05208fc838629b062e0264a001dc503fcccc8db6494b8f7e66c82b7b0d581",
+    "url": "https://bybit-exchange.github.io/docs/v5/ws/connect"
+  },
+  "geo-anthropic": {
+    "count": 21,
+    "observed_since": "2026-12-25",
+    "sha256": "96dd81ea55482e03ccfb02548acbc31557e151cc98bd0cdeb33e100c4ed3e019",
+    "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/classical/anthropic.list"
+  },
+  "geo-binance": {
+    "count": 46,
+    "observed_since": "2026-12-25",
+    "sha256": "dba63046d7ad2662f8bdc13286dd2e66d4f7aeea0259c023e37837f8a1f572ef",
+    "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/classical/binance.list"
+  },
+  "geo-bybit": {
+    "count": 22,
+    "observed_since": "2026-12-25",
+    "sha256": "beddff78a0e6b350a74cbff2af6b22d06277c7c6bc861d7f70dd0fc50490928e",
+    "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/classical/bybit.list"
+  },
+  "geo-category-ads-all": {
+    "count": 916,
+    "observed_since": "2026-12-25",
+    "sha256": "61df1a5fb1842855240fb5a6a016c6e59600b944cdd8d1831e8f1d67fb22e54e",
+    "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/classical/category-ads-all.list"
+  },
+  "geo-category-cryptocurrency": {
+    "count": 248,
+    "observed_since": "2026-12-25",
+    "sha256": "f4d1855d15d3c088e76c2314bbc6303969411aa1a487ef669364177f0558680b",
+    "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/classical/category-cryptocurrency.list"
+  },
+  "geo-gfw": {
+    "count": 4474,
+    "observed_since": "2026-12-25",
+    "sha256": "a9bbf67b7f4f939e083e59e3c0a4872887f71b2eba7b5c12cdea62d7d14542c1",
+    "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/classical/gfw.list"
+  },
+  "geo-google": {
+    "count": 969,
+    "observed_since": "2026-12-25",
+    "sha256": "4bda75e9bfaa2cef6b3f383cd3fd940fadaeb7f9492c6535af3f8bd7617f2560",
+    "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/classical/google.list"
+  },
+  "geo-okx": {
+    "count": 10,
+    "observed_since": "2026-12-25",
+    "sha256": "6f7d3d1813ea69ee8637e864e305fc8e4fdc4284aada98a6df8d1d3eeeb73f09",
+    "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/classical/okx.list"
+  },
+  "geo-openai": {
+    "count": 29,
+    "observed_since": "2026-12-25",
+    "sha256": "7983db33c033354772824939804f455c0c2a58a231320e9990a0a53f8d3525e3",
+    "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/classical/openai.list"
+  },
+  "geo-steam": {
+    "count": 61,
+    "observed_since": "2026-12-25",
+    "sha256": "ac715e2f772df33e7e1ccd0cbec7b5e47226b948fc1f3778db83641de3fcc93d",
+    "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/classical/steam.list"
+  },
+  "geo-telegram": {
+    "count": 21,
+    "observed_since": "2026-12-25",
+    "sha256": "77beba9f89ec29de7c4858447b65808944fbcfd02b31213d94a6f69b4985a968",
+    "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/classical/telegram.list"
+  },
+  "telegram-ip": {
+    "count": 12,
+    "observed_since": "2026-12-25",
+    "sha256": "48fac37f94a6c3317cc0ace88abb14744757ab47b859b4976ba947e754204cb9",
+    "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/telegram.list"
+  },
+  "tgip": {
+    "count": 14,
+    "observed_since": "2026-12-25",
+    "sha256": "37edc58cba4d791d34034e6caa67eba2dba07f13aaee35f6185410148c21f4dd",
+    "url": "https://core.telegram.org/resources/cidr.txt"
+  },
+  "wAdv": {
+    "count": 840,
+    "observed_since": "2026-12-25",
+    "sha256": "af8c0bc96ece41dde4b3f7a65be5437098b887b9bff35f5ace979e7f0a19fd9d",
+    "url": "https://raw.githubusercontent.com/w37fhy/QuantumultX/master/Rules/Advertising.list"
+  }
+}
