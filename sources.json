@@ -60,9 +60,9 @@
     "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/WeChat/WeChat.list"
   },
   "anti": {
-    "count": 104581,
-    "observed_since": "2026-12-25",
-    "sha256": "b9ccdfbd3009e72f625f9d6c02a55a650673072817dc40d3cb46fecfefb75b9f",
+    "count": 105430,
+    "observed_since": "2026-12-26",
+    "sha256": "91587a75a2d05857fcb5d48bf58ec7e7ab2a16cf7b49b589654b9a72fb2a741d",
     "url": "https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-surge.txt"
   },
   "binanceguide": {
