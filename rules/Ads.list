@@ -30,6 +30,7 @@ HOST,ad.jia.360.cn,reject
 HOST,ad.jiemian.com,reject
 HOST,ad.life.360.cn,reject
 HOST,ad.maoyan.com,reject
+HOST,ad.nbxskeji.com,reject
 HOST,ad.ozone.ru,reject
 HOST,ad.partner.gifshow.com,reject
 HOST,ad.richmob.cn,reject
@@ -447,6 +448,7 @@ HOST,recmd-cmp.hismarttv.com,reject
 HOST,recommend-drcn.hms.dbankcloud.cn,reject
 HOST,reklama.mail.ru,reject
 HOST,report.ap.yandex-net.ru,reject
+HOST,report.shunchangzhixing.com,reject
 HOST,resource-cmp.hismarttv.com,reject
 HOST,rich.kuwo.cn,reject
 HOST,roi.soulapp.cn,reject
@@ -462,6 +464,7 @@ HOST,saad.ms.zhangyue.net,reject
 HOST,saxn.sina.com.cn,reject
 HOST,saxs.sina.com.cn,reject
 HOST,sdapprecv.app.cntvwb.cn,reject
+HOST,sdk-adx.shanghailingye.cn,reject
 HOST,sdk-cache.video.ptqy.gitv.tv,reject
 HOST,sdk-track.66mobi.com,reject
 HOST,sdk.1rtb.net,reject
@@ -538,6 +541,7 @@ HOST,track.tiara.kakao.com,reject
 HOST,tracking-adnet.vivo.com.cn,reject
 HOST,tracking.intl.miui.com,reject
 HOST,tracklog.58.com,reject
+HOST,tstatic.66mobi.com,reject
 HOST,tunion-api.m.taobao.com,reject
 HOST,tvapp.hpplay.cn,reject
 HOST,tx-ad.a.yximgs.com,reject

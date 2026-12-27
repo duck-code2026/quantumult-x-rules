@@ -1,8 +1,8 @@
 {
   "AWA": {
-    "count": 670,
-    "observed_since": "2026-12-25",
-    "sha256": "d91746abcb9da51c5c1ec401a61eb560e1ae6c5959c56b771b0e34f555507991",
+    "count": 684,
+    "observed_since": "2026-12-27",
+    "sha256": "1364831538fc518233e85c5c5b367b8d29c840d167b08333f65b5c5831f9876a",
     "url": "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/Filters/AWAvenue-Ads-Rule-QuantumultX-Only.Ads.list"
   },
   "China": {
@@ -132,9 +132,9 @@
     "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/classical/category-cryptocurrency.list"
   },
   "geo-gfw": {
-    "count": 4474,
-    "observed_since": "2026-12-25",
-    "sha256": "a9bbf67b7f4f939e083e59e3c0a4872887f71b2eba7b5c12cdea62d7d14542c1",
+    "count": 4475,
+    "observed_since": "2026-12-27",
+    "sha256": "714e0c260759a22021c810916efb31468d468005dd4222ac530c4041209b66cd",
     "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/classical/gfw.list"
   },
   "geo-google": {
