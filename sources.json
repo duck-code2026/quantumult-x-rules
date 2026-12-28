@@ -132,9 +132,9 @@
     "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/classical/category-cryptocurrency.list"
   },
   "geo-gfw": {
-    "count": 4475,
-    "observed_since": "2026-12-27",
-    "sha256": "714e0c260759a22021c810916efb31468d468005dd4222ac530c4041209b66cd",
+    "count": 4515,
+    "observed_since": "2026-12-28",
+    "sha256": "29d09aba0bc44145847442f9eef958e3d3b4bf4d7490c909274aec507e210409",
     "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/classical/gfw.list"
   },
   "geo-google": {
