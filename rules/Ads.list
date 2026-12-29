@@ -90,7 +90,6 @@ HOST,ads.cup.com.cn,reject
 HOST,ads.dahlmessenger.com,reject
 HOST,ads.finance.yahoo.com,reject
 HOST,ads.flurry.com,reject
-HOST,ads.google.cn,reject
 HOST,ads.icloseli.cn,reject
 HOST,ads.icq.com,reject
 HOST,ads.ishansong.com,reject
@@ -123,7 +122,6 @@ HOST,adsapp.telega.info,reject
 HOST,adsdk.vivo.com.cn,reject
 HOST,adsdk.yandex.ru,reject
 HOST,adsebs.ximalaya.com,reject
-HOST,adsense.google.cn,reject
 HOST,adsfile.bssdlbig.kugou.com,reject
 HOST,adsfilebssdlbig.ali.kugou.com,reject
 HOST,adsfileretry.service.kugou.com,reject
@@ -191,6 +189,7 @@ HOST,analytics.google.com,reject
 HOST,analytics.mobile.yandex.net,reject
 HOST,analytics.oceanengine.com,reject
 HOST,analytics.slashdotmedia.com,reject
+HOST,analytics.us.tiktok.com,reject
 HOST,analytics.vk.ru,reject
 HOST,analytics.wildberries.ru,reject
 HOST,ap.dongdianqiu.com,reject
@@ -242,6 +241,7 @@ HOST,baichuan-sdk.taobao.com,reject
 HOST,bdad.123pan.cn,reject
 HOST,bdapi-ads.realmemobile.com,reject
 HOST,bdapi-in-ads.realmemobile.com,reject
+HOST,bdlog.tanx.com,reject
 HOST,beginners-adv.ozon.ru,reject
 HOST,bgg.baidu.com,reject
 HOST,bianxian.com,reject
@@ -251,6 +251,7 @@ HOST,bj.ad.track.66mobi.com,reject
 HOST,bloodhound.spotify.com,reject
 HOST,boost-cmp.hismarttv.com,reject
 HOST,bootpreload.uve.weibo.com,reject
+HOST,bootrealtime.uve.weibo.com,reject
 HOST,brandadsstatic.vivo.com.cn,reject
 HOST,browser-intake-datadoghq.com,reject
 HOST,bs.mail.ru,reject
@@ -333,6 +334,7 @@ HOST,iadcontent.apple.com,reject
 HOST,iadmoo.apple.com,reject
 HOST,ifengad.3g.ifeng.com,reject
 HOST,ifs.tanx.com,reject
+HOST,im-x.jd.com,reject
 HOST,image-ad.sm.cn,reject
 HOST,image.hpplay.cn,reject
 HOST,img-c.heytapimage.com,reject
@@ -433,6 +435,8 @@ HOST,pixel.rustore.ru,reject
 HOST,pixel.yandex.com,reject
 HOST,pl.cp31.ott.cibntv.net,reject
 HOST,pms.mb.qq.com,reject
+HOST,preload-click.uve.weibo.com,reject
+HOST,preload-impression.uve.weibo.com,reject
 HOST,prodvizhenie-adv.ozon.ru,reject
 HOST,prom-sdkv2.jysper.net,reject
 HOST,promotion-partner.kuaishou.com,reject
@@ -478,6 +482,7 @@ HOST,sdk.markmedia.com.cn,reject
 HOST,sdk.mobads.adwangmai.com,reject
 HOST,sdkapi.cloooud.com,reject
 HOST,sdkauth.hpplay.cn,reject
+HOST,sdkclick.uve.weibo.com,reject
 HOST,sdkconfig.play.aiseet.atianqi.com,reject
 HOST,sdkconfig.video.qq.com,reject
 HOST,search.ixigua.com,reject
@@ -500,6 +505,7 @@ HOST,sentry.wb.ru,reject
 HOST,sentry.x5.ru,reject
 HOST,service.vmos.cn,reject
 HOST,sf16-static.i18n-pglstatp.com,reject
+HOST,sh.jd.com,reject
 HOST,skdisplay.jd.com,reject
 HOST,sl.hpplay.cn,reject
 HOST,smad.ms.zhangyue.net,reject
@@ -517,6 +523,7 @@ HOST,stats.rustore.ru,reject
 HOST,stats.telega.info,reject
 HOST,stats.vk-portal.net,reject
 HOST,stg-data.ads.heytapmobi.com,reject
+HOST,sugar.zhihu.com,reject
 HOST,sv-video.play.aiseet.atianqi.com,reject
 HOST,syh-imp.cdnjtzy.com,reject
 HOST,t-adx.52qumao.com,reject
@@ -566,6 +573,7 @@ HOST,vipgslb.hpplay.cn,reject
 HOST,visor.sberbank.ru,reject
 HOST,volc.bj.ad.track.66mobi.com,reject
 HOST,w.l.qq.com,reject
+HOST,wbapp.uve.weibo.com,reject
 HOST,wc.51.la,reject
 HOST,wcp.taobao.com,reject
 HOST,weather-community-drcn.weather.dbankcloud.cn,reject
