@@ -664,11 +664,16 @@ HOST-SUFFIX,youtube.co.hu,proxy
 HOST-SUFFIX,youtube.co.id,proxy
 HOST-SUFFIX,youtube.co.il,proxy
 HOST-SUFFIX,youtube.co.in,proxy
+HOST-SUFFIX,youtube.co.it,proxy
 HOST-SUFFIX,youtube.co.jp,proxy
 HOST-SUFFIX,youtube.co.ke,proxy
 HOST-SUFFIX,youtube.co.kr,proxy
 HOST-SUFFIX,youtube.co.ma,proxy
+HOST-SUFFIX,youtube.co.me,proxy
+HOST-SUFFIX,youtube.co.ni,proxy
+HOST-SUFFIX,youtube.co.nl,proxy
 HOST-SUFFIX,youtube.co.nz,proxy
+HOST-SUFFIX,youtube.co.rs,proxy
 HOST-SUFFIX,youtube.co.th,proxy
 HOST-SUFFIX,youtube.co.tz,proxy
 HOST-SUFFIX,youtube.co.ug,proxy
@@ -686,6 +691,7 @@ HOST-SUFFIX,youtube.com.bo,proxy
 HOST-SUFFIX,youtube.com.br,proxy
 HOST-SUFFIX,youtube.com.by,proxy
 HOST-SUFFIX,youtube.com.co,proxy
+HOST-SUFFIX,youtube.com.cy,proxy
 HOST-SUFFIX,youtube.com.do,proxy
 HOST-SUFFIX,youtube.com.ec,proxy
 HOST-SUFFIX,youtube.com.ee,proxy
@@ -699,6 +705,7 @@ HOST-SUFFIX,youtube.com.hn,proxy
 HOST-SUFFIX,youtube.com.hr,proxy
 HOST-SUFFIX,youtube.com.jm,proxy
 HOST-SUFFIX,youtube.com.jo,proxy
+HOST-SUFFIX,youtube.com.kh,proxy
 HOST-SUFFIX,youtube.com.kw,proxy
 HOST-SUFFIX,youtube.com.lb,proxy
 HOST-SUFFIX,youtube.com.lv,proxy
@@ -731,6 +738,7 @@ HOST-SUFFIX,youtube.cr,proxy
 HOST-SUFFIX,youtube.cz,proxy
 HOST-SUFFIX,youtube.de,proxy
 HOST-SUFFIX,youtube.dk,proxy
+HOST-SUFFIX,youtube.ec,proxy
 HOST-SUFFIX,youtube.ee,proxy
 HOST-SUFFIX,youtube.es,proxy
 HOST-SUFFIX,youtube.fi,proxy
@@ -739,8 +747,10 @@ HOST-SUFFIX,youtube.ge,proxy
 HOST-SUFFIX,youtube.gr,proxy
 HOST-SUFFIX,youtube.gt,proxy
 HOST-SUFFIX,youtube.hk,proxy
+HOST-SUFFIX,youtube.hn,proxy
 HOST-SUFFIX,youtube.hr,proxy
 HOST-SUFFIX,youtube.hu,proxy
+HOST-SUFFIX,youtube.id,proxy
 HOST-SUFFIX,youtube.ie,proxy
 HOST-SUFFIX,youtube.in,proxy
 HOST-SUFFIX,youtube.iq,proxy
@@ -751,6 +761,7 @@ HOST-SUFFIX,youtube.jp,proxy
 HOST-SUFFIX,youtube.kr,proxy
 HOST-SUFFIX,youtube.kz,proxy
 HOST-SUFFIX,youtube.la,proxy
+HOST-SUFFIX,youtube.li,proxy
 HOST-SUFFIX,youtube.lk,proxy
 HOST-SUFFIX,youtube.lt,proxy
 HOST-SUFFIX,youtube.lu,proxy
@@ -792,6 +803,7 @@ HOST-SUFFIX,youtube.ua,proxy
 HOST-SUFFIX,youtube.ug,proxy
 HOST-SUFFIX,youtube.uy,proxy
 HOST-SUFFIX,youtube.vn,proxy
+HOST-SUFFIX,youtubebrandcast.com,proxy
 HOST-SUFFIX,youtubeeducation.com,proxy
 HOST-SUFFIX,youtubefanfest.com,proxy
 HOST-SUFFIX,youtubegaming.com,proxy
@@ -803,6 +815,8 @@ HOST-SUFFIX,youtubego.id,proxy
 HOST-SUFFIX,youtubego.in,proxy
 HOST-SUFFIX,youtubekids.com,proxy
 HOST-SUFFIX,youtubemobilesupport.com,proxy
+HOST-SUFFIX,youtubemusic.com,proxy
+HOST-SUFFIX,youtubetv.com,proxy
 HOST-SUFFIX,yt.be,proxy
 HOST-SUFFIX,ytimg.com,proxy
 HOST-SUFFIX,zukunftswerkstatt.de,proxy
