@@ -1,8 +1,8 @@
 {
   "AWA": {
-    "count": 698,
-    "observed_since": "2026-12-29",
-    "sha256": "e2f258aada6379cc841a4ccde1d191d875d65c8d84c9655a43a1cb2588d3ade1",
+    "count": 700,
+    "observed_since": "2026-12-31",
+    "sha256": "83888867a421150d4b29f9c1a6c8d775cbf2d418a5edbd67482eee79cae3ce0b",
     "url": "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/Filters/AWAvenue-Ads-Rule-QuantumultX-Only.Ads.list"
   },
   "China": {
@@ -120,15 +120,15 @@
     "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/classical/bybit.list"
   },
   "geo-category-ads-all": {
-    "count": 917,
-    "observed_since": "2026-12-30",
-    "sha256": "9ea9aa5c0dbc411785f86ecefc228b95554028656053291b63dddf8d480f90ef",
+    "count": 904,
+    "observed_since": "2026-12-31",
+    "sha256": "86cc1a2df2dd5f418c9c646fb708b9c0718397b71cea4be2edf96ba91a6c8b02",
     "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/classical/category-ads-all.list"
   },
   "geo-category-cryptocurrency": {
-    "count": 248,
-    "observed_since": "2026-12-25",
-    "sha256": "f4d1855d15d3c088e76c2314bbc6303969411aa1a487ef669364177f0558680b",
+    "count": 249,
+    "observed_since": "2026-12-31",
+    "sha256": "4eeb596aa41d42ccc2d4f490510c631bcf656232ec1e38d02e94766f9d73b16c",
     "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/classical/category-cryptocurrency.list"
   },
   "geo-gfw": {
@@ -138,9 +138,9 @@
     "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/classical/gfw.list"
   },
   "geo-google": {
-    "count": 983,
-    "observed_since": "2026-12-30",
-    "sha256": "bb7b31f442743d1b9c0e3a414189d14488c51cadf3acbf2a8af39b4a09969d64",
+    "count": 984,
+    "observed_since": "2026-12-31",
+    "sha256": "31f124e02e4a8849685e05babb424b0060929a1641ea754d542e5e11fddccc2f",
     "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/classical/google.list"
   },
   "geo-okx": {

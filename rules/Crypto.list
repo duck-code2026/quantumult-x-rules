@@ -11,6 +11,8 @@ HOST,onekey.zendesk.com,proxy
 HOST,straitsx-826709081262441084-b790f87a2ae6fd417434295.freshchat.com,proxy
 HOST,stream.manepa.jp,proxy
 HOST,stream.spark-fintech.com,proxy
+HOST,zftksc.cdn-settings.appsflyersdk.com,proxy
+HOST,zftksc.launches.appsflyersdk.com,proxy
 HOST-SUFFIX,1inch.io,proxy
 HOST-SUFFIX,aave.com,proxy
 HOST-SUFFIX,aicoin.cn,proxy
@@ -211,6 +213,7 @@ HOST-SUFFIX,mexc.com,proxy
 HOST-SUFFIX,mexcsensors.com,proxy
 HOST-SUFFIX,mirror.xyz,proxy
 HOST-SUFFIX,mytokenapi.com,proxy
+HOST-SUFFIX,nano.org,proxy
 HOST-SUFFIX,nexo.com,proxy
 HOST-SUFFIX,nexo.io,proxy
 HOST-SUFFIX,nftstatic.com,proxy
@@ -290,6 +293,7 @@ HOST-SUFFIX,wisekey.com.hk,proxy
 HOST-SUFFIX,wsot2022.com,proxy
 HOST-SUFFIX,wynd.network,proxy
 HOST-SUFFIX,wyndlabs.ai,proxy
+HOST-SUFFIX,xhpjc6-cdn-settings.appsflyersdk.com,proxy
 HOST-SUFFIX,xlayer.tech,proxy
 HOST-SUFFIX,zapper.fi,proxy
 HOST-SUFFIX,zb.app,proxy

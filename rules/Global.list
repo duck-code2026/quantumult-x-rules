@@ -86,6 +86,10 @@ HOST,public-us-pingsx.api.clonoth.com,proxy
 HOST,push-apple.com.akadns.net,proxy
 HOST,q676790b.pmhcjk.com,proxy
 HOST,qualcomm.sc.omtrdc.net,proxy
+HOST,roovza-launches.appsflyersdk.com,proxy
+HOST,roovza.inapps.appsflyersdk.com,proxy
+HOST,roovza.launches.appsflyersdk.com,proxy
+HOST,roovza.skadsdk.appsflyersdk.com,proxy
 HOST,rpg.pic-imges.com,proxy
 HOST,rss.4040940.xyz,proxy
 HOST,rss.datuan.dev,proxy
@@ -805,6 +809,7 @@ HOST-SUFFIX,9k6v4y.cyou,proxy
 HOST-SUFFIX,9nation.com.au,proxy
 HOST-SUFFIX,9news.com.au,proxy
 HOST-SUFFIX,9now.com.au,proxy
+HOST-SUFFIX,9oju31.launches.appsflyersdk.com,proxy
 HOST-SUFFIX,9tak-nav.buzz,proxy
 HOST-SUFFIX,9to5google.com,proxy
 HOST-SUFFIX,9to5mac.com,proxy
@@ -7276,6 +7281,7 @@ HOST-SUFFIX,disney.in,proxy
 HOST-SUFFIX,disney.io,proxy
 HOST-SUFFIX,disney.it,proxy
 HOST-SUFFIX,disney.my,proxy
+HOST-SUFFIX,disney.my.sentry.io,proxy
 HOST-SUFFIX,disney.nl,proxy
 HOST-SUFFIX,disney.no,proxy
 HOST-SUFFIX,disney.ph,proxy
@@ -10632,6 +10638,7 @@ HOST-SUFFIX,getpricetag.com,proxy
 HOST-SUFFIX,getprintersupports.com,proxy
 HOST-SUFFIX,getsafety.com,proxy
 HOST-SUFFIX,getscorecash.com,proxy
+HOST-SUFFIX,getsentry.com,proxy
 HOST-SUFFIX,getsession.org,proxy
 HOST-SUFFIX,getsexgames.com,proxy
 HOST-SUFFIX,getsocialscope.com,proxy
@@ -11008,7 +11015,6 @@ HOST-SUFFIX,goodtv.tv,proxy
 HOST-SUFFIX,goofind.com,proxy
 HOST-SUFFIX,google.ac,proxy
 HOST-SUFFIX,google.af,proxy
-HOST-SUFFIX,google.ai,proxy
 HOST-SUFFIX,google.com.ao,proxy
 HOST-SUFFIX,google.com.bw,proxy
 HOST-SUFFIX,google.com.ck,proxy
@@ -21794,6 +21800,8 @@ HOST-SUFFIX,sensorynetworks.com,proxy
 HOST-SUFFIX,sensualgirls.org,proxy
 HOST-SUFFIX,sensualmothers.com,proxy
 HOST-SUFFIX,sensueel.net,proxy
+HOST-SUFFIX,sentry-cdn.com,proxy
+HOST-SUFFIX,sentry.dev,proxy
 HOST-SUFFIX,senzuritv.net,proxy
 HOST-SUFFIX,seo-dash.net,proxy
 HOST-SUFFIX,seodirector.ai,proxy
@@ -22048,6 +22056,7 @@ HOST-SUFFIX,sgcheck.ru,proxy
 HOST-SUFFIX,sgp.file.myqcloud.com,proxy
 HOST-SUFFIX,sgp1.fun,proxy
 HOST-SUFFIX,sgpstatp.com,proxy
+HOST-SUFFIX,sgqt0j.launches.appsflyersdk.com,proxy
 HOST-SUFFIX,sgr.com.br,proxy
 HOST-SUFFIX,sgspe.de,proxy
 HOST-SUFFIX,sgspt.buzz,proxy

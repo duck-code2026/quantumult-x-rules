@@ -189,6 +189,7 @@ HOST,analytics.google.com,reject
 HOST,analytics.mobile.yandex.net,reject
 HOST,analytics.oceanengine.com,reject
 HOST,analytics.slashdotmedia.com,reject
+HOST,analytics.tiktok.com,reject
 HOST,analytics.us.tiktok.com,reject
 HOST,analytics.vk.ru,reject
 HOST,analytics.wildberries.ru,reject
@@ -287,6 +288,7 @@ HOST,cwx.lianwangtech.com,reject
 HOST,da.statisticslinks.com,reject
 HOST,datacollection.uve.weibo.com,reject
 HOST,de.as.pptv.com,reject
+HOST,disney.my.sentry.io,reject
 HOST,dispatcher.360in.com,reject
 HOST,dsp-x.jd.com,reject
 HOST,dsp.fcbox.com,reject
@@ -412,7 +414,13 @@ HOST,new-adv.ozon.ru,reject
 HOST,newvoice.chiq5.smart-tv.cn,reject
 HOST,nex.163.com,reject
 HOST,o-sdk.mediation.unity3d.com,reject
+HOST,o207216.ingest.sentry.io,reject
+HOST,o207216.ingest.us.sentry.io,reject
 HOST,o2o.api.xiaomi.com,reject
+HOST,o30969.ingest.us.sentry.io,reject
+HOST,o33249.ingest.sentry.io,reject
+HOST,o33249.ingest.us.sentry.io,reject
+HOST,o4504926511693824.ingest.sentry.io,reject
 HOST,offerwall.yandex.net,reject
 HOST,ogads-pa.clients6.google.com,reject
 HOST,open-set-api.shenshiads.com,reject
@@ -512,6 +520,8 @@ HOST,smad.ms.zhangyue.net,reject
 HOST,smartad.10010.com,reject
 HOST,splashimgbssdl.yun.kugou.com,reject
 HOST,srch-telemeter10.g.smailru.net,reject
+HOST,ssp-sdk-api.jiguang.cn,reject
+HOST,ssp-sdk-status.jiguang.cn,reject
 HOST,ssp.cloooud.com,reject
 HOST,stacks.vk-portal.net,reject
 HOST,static-s.iqiyi.com,reject
@@ -1296,8 +1306,10 @@ HOST-SUFFIX,adrunnr.com,reject
 HOST-SUFFIX,ads-api-o.api.leiniao.com,reject
 HOST-SUFFIX,ads-api-t.my7v.com,reject
 HOST-SUFFIX,ads-api.duolingo.com,reject
+HOST-SUFFIX,ads-api.tiktok.com,reject
 HOST-SUFFIX,ads-o.res.leiniao.com,reject
 HOST-SUFFIX,ads-pixiv.net,reject
+HOST-SUFFIX,ads-sg.tiktok.com,reject
 HOST-SUFFIX,ads-twitter.com,reject
 HOST-SUFFIX,ads-union.jd.com,reject
 HOST-SUFFIX,ads-uo.api.leiniao.com,reject
@@ -1313,6 +1325,7 @@ HOST-SUFFIX,ads.sber.ru,reject
 HOST-SUFFIX,ads.service.kugou.com,reject
 HOST-SUFFIX,ads.sina.com,reject
 HOST-SUFFIX,ads.sohu.com,reject
+HOST-SUFFIX,ads.tiktok.com,reject
 HOST-SUFFIX,ads.uc.cn,reject
 HOST-SUFFIX,ads.union.jd.com,reject
 HOST-SUFFIX,ads.unitychina.cn,reject
@@ -1522,7 +1535,6 @@ HOST-SUFFIX,analytics.163.com,reject
 HOST-SUFFIX,analytics.cloud.unity3d.com,reject
 HOST-SUFFIX,analytics.facebook.com,reject
 HOST-SUFFIX,analytics.query.yahoo.com,reject
-HOST-SUFFIX,analytics.tiktok.com,reject
 HOST-SUFFIX,analytics.umetrip.com,reject
 HOST-SUFFIX,analytics.vk.com,reject
 HOST-SUFFIX,analytics.vpc.duolingo.com,reject
@@ -1645,7 +1657,6 @@ HOST-SUFFIX,appmetrica.yango.com,reject
 HOST-SUFFIX,appnext.com,reject
 HOST-SUFFIX,appodealx.com,reject
 HOST-SUFFIX,appsflyer.com,reject
-HOST-SUFFIX,appsflyersdk.com,reject
 HOST-SUFFIX,appsupport.stargame.com,reject
 HOST-SUFFIX,apptracer.ru,reject
 HOST-SUFFIX,appuu.cn,reject
@@ -2350,7 +2361,6 @@ HOST-SUFFIX,data.mistat.intl.xiaomi.com,reject
 HOST-SUFFIX,data.mistat.rus.xiaomi.com,reject
 HOST-SUFFIX,data.mistat.xiaomi.com,reject
 HOST-SUFFIX,datax.baidu.com,reject
-HOST-SUFFIX,datayi.cn,reject
 HOST-SUFFIX,datouniao.com,reject
 HOST-SUFFIX,day66.com,reject
 HOST-SUFFIX,dazhantai.com,reject
@@ -2974,7 +2984,6 @@ HOST-SUFFIX,geo2.adobe.com,reject
 HOST-SUFFIX,geobanner.alt.com,reject
 HOST-SUFFIX,geobanner.friendfinder.com,reject
 HOST-SUFFIX,getnormalizedurl.com,reject
-HOST-SUFFIX,getsentry.com,reject
 HOST-SUFFIX,gg.0598yu.com,reject
 HOST-SUFFIX,gg.5173.com,reject
 HOST-SUFFIX,gg.51cto.com,reject
@@ -3007,7 +3016,6 @@ HOST-SUFFIX,gi.xi.gxabj.com,reject
 HOST-SUFFIX,gia.jd.com,reject
 HOST-SUFFIX,gimg.baidu.com,reject
 HOST-SUFFIX,gimg.bitauto.com,reject
-HOST-SUFFIX,gio.ren,reject
 HOST-SUFFIX,giocdn.com,reject
 HOST-SUFFIX,girlcc.cc,reject
 HOST-SUFFIX,gj500.com,reject
@@ -3069,8 +3077,6 @@ HOST-SUFFIX,greenxfs.down.123ch.cn,reject
 HOST-SUFFIX,gridsum.com,reject
 HOST-SUFFIX,gridsumdissector.cn,reject
 HOST-SUFFIX,gridsumdissector.com,reject
-HOST-SUFFIX,growin.cn,reject
-HOST-SUFFIX,growingio.cn,reject
 HOST-SUFFIX,growingio.com,reject
 HOST-SUFFIX,gs.amplitude.com,reject
 HOST-SUFFIX,gs.eu.amplitude.com,reject
@@ -5109,17 +5115,13 @@ HOST-SUFFIX,seewhy.com,reject
 HOST-SUFFIX,seg.sharethis.com,reject
 HOST-SUFFIX,segment.com,reject
 HOST-SUFFIX,segment.io,reject
-HOST-SUFFIX,segmenthub.com,reject
 HOST-SUFFIX,segmentify.com,reject
 HOST-SUFFIX,sekindo.com,reject
 HOST-SUFFIX,sensors.umetrip.com.cn,reject
 HOST-SUFFIX,sensorsdata.ruguoapp.com,reject
 HOST-SUFFIX,sentiance.com,reject
-HOST-SUFFIX,sentry-cdn.com,reject
 HOST-SUFFIX,sentry.d.mi.com,reject
 HOST-SUFFIX,sentry.d.xiaomi.net,reject
-HOST-SUFFIX,sentry.dev,reject
-HOST-SUFFIX,sentry.io,reject
 HOST-SUFFIX,sentry.music.163.com,reject
 HOST-SUFFIX,servebom.com,reject
 HOST-SUFFIX,server.m.pp.cn,reject
