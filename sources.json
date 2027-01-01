@@ -60,9 +60,9 @@
     "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/WeChat/WeChat.list"
   },
   "anti": {
-    "count": 107233,
-    "observed_since": "2026-12-29",
-    "sha256": "1ef4a80f2e343bd09d88885463fe300308c5f93111007469c2aa01c070194671",
+    "count": 108650,
+    "observed_since": "2027-01-01",
+    "sha256": "2dbb58fa9070a812498e69e1a016dd9dc480c717e9c0e86c252b726acc6285c8",
     "url": "https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-surge.txt"
   },
   "binanceguide": {
@@ -120,9 +120,9 @@
     "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/classical/bybit.list"
   },
   "geo-category-ads-all": {
-    "count": 904,
-    "observed_since": "2026-12-31",
-    "sha256": "86cc1a2df2dd5f418c9c646fb708b9c0718397b71cea4be2edf96ba91a6c8b02",
+    "count": 905,
+    "observed_since": "2027-01-01",
+    "sha256": "b56a99cbcec6f31b8b4caf9e9e0d0c6be86a37bcb168e09d783d470772e6efb6",
     "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/classical/category-ads-all.list"
   },
   "geo-category-cryptocurrency": {
@@ -138,9 +138,9 @@
     "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/classical/gfw.list"
   },
   "geo-google": {
-    "count": 984,
-    "observed_since": "2026-12-31",
-    "sha256": "31f124e02e4a8849685e05babb424b0060929a1641ea754d542e5e11fddccc2f",
+    "count": 986,
+    "observed_since": "2027-01-01",
+    "sha256": "6a16c7a669c4d230220d63061494f591eaabcbba64dfcae80d960312cc8e7340",
     "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/classical/google.list"
   },
   "geo-okx": {

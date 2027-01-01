@@ -1352,6 +1352,7 @@ HOST-SUFFIX,adsatt.espn.starwave.com,reject
 HOST-SUFFIX,adsatt.familyfun.starwave.com,reject
 HOST-SUFFIX,adsatt.go.starwave.com,reject
 HOST-SUFFIX,adsatt.movies.starwave.com,reject
+HOST-SUFFIX,adsbygoogle.com,reject
 HOST-SUFFIX,adscdn.baidu.com,reject
 HOST-SUFFIX,adsclick.qq.com,reject
 HOST-SUFFIX,adsco.re,reject
